@@ -60,12 +60,6 @@ This project presents an end-to-end analysis of an e-commerce dataset using SQL 
 
 ---
 
-## 🔹 Dashboard Preview
-
-(Add your dashboard image here)
-
----
-
 ## 🔹 Conclusion
 
 This project demonstrates how data can be transformed into actionable insights using SQL and Power BI. It highlights key business trends and supports data-driven decision-making.
